@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Portfolio</title>
+<meta name="claude:search" content="Muhammad Subhan’s portfolio page, listing AI and Canva skills, projects built with Flow AI, and freelancing and GitHub profiles. A clean single-page layout with an emerald and gold look, glass cards and gentle animations.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#071a17;--bg2:#0d3129;--ink:#f1f4ee;--mute:#b4c6bd;--glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.13);--gold:#dfc38a;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f4f3ec;--bg2:#dcebe3;--ink:#0d2922;--mute:#4b655c;--glass:rgba(255,255,255,.6);--line:rgba(13,41,34,.14);--gold:#85621b;color-scheme:light}}
+:root[data-theme=light]{--bg:#f4f3ec;--bg2:#dcebe3;--ink:#0d2922;--mute:#4b655c;--glass:rgba(255,255,255,.6);--line:rgba(13,41,34,.14);--gold:#85621b;color-scheme:light}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100%;background:radial-gradient(circle at 85% 0,var(--bg2),transparent 55%),radial-gradient(circle at 0 60%,var(--bg2),transparent 45%),var(--bg);color:var(--ink);font:16px/1.65 'Manrope',system-ui,sans-serif}
+.w{max-width:960px;width:100%;margin:auto;padding-left:22px;padding-right:22px}
+header{padding:20px 0 40px}
+nav{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;width:max-content;max-width:100%;margin:0 auto 90px;padding:6px 10px;border:1px solid var(--line);border-radius:40px;background:var(--glass);backdrop-filter:blur(14px)}
+nav a{color:var(--ink);text-decoration:none;padding:5px 14px;border-radius:30px}
+nav a:hover{background:var(--line)}
+h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.1}
+h1{font-size:clamp(2.6rem,9vw,5.2rem);margin:0 0 14px}
+h2{font-size:clamp(1.6rem,4vw,2.1rem);margin:0 0 22px}
+.role{font-size:clamp(1.15rem,3vw,1.5rem);color:var(--gold);min-height:1.7em;margin:0 0 10px}
+header p{max-width:36em;color:var(--mute);margin-top:0}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+a.btn{padding:12px 26px;border-radius:40px;text-decoration:none;font-weight:600;border:1px solid var(--gold);color:var(--gold);transition:transform .2s,box-shadow .2s}
+a.btn.main{background:var(--gold);color:var(--bg)}
+a.btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.25)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+section{padding-top:72px;scroll-margin-top:10px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+li{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:22px;color:var(--mute);backdrop-filter:blur(14px)}
+li b{display:block;color:var(--ink);font-size:1.08rem;margin-bottom:6px}
+#projects li{min-height:150px;transition:transform .25s,border-color .25s;background:radial-gradient(240px circle at var(--x,-300px) var(--y,-300px),rgba(223,195,138,.2),transparent),var(--glass)}
+#projects li:hover{transform:translateY(-5px);border-color:var(--gold)}
+#projects li b{font:500 1.35rem/1.3 'Fraunces',Georgia,serif}
+li a,summary{color:var(--gold);font-weight:600}
+summary{margin-top:12px;cursor:pointer}
+#contact ul{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+output{display:block;margin:12px 0 8px;padding:8px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-align:right;font-size:1.3rem;overflow-wrap:anywhere}
+#k{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#k button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:8px;background:var(--glass);color:var(--ink);cursor:pointer}
+footer{padding-top:60px;padding-bottom:30px;color:var(--mute)}
+.r{opacity:0;transform:translateY(18px)}
+section{transition:opacity .6s,transform .6s}
+header .w{text-align:center}
+header p{margin-left:auto;margin-right:auto}
+.acts{justify-content:center}
+.mono{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:7px;display:grid;place-items:center;color:var(--gold);font:500 1.8rem 'Fraunces',Georgia,serif}
+nav{margin-bottom:64px}
+h2{text-align:center}
+#tools span{display:inline-block;margin:4px 6px 0 0;padding:3px 12px;border:1px solid var(--line);border-radius:30px;font-size:.92rem}
+#cf{display:grid;gap:12px;max-width:520px;margin:0 auto 24px}
+#cf input,#cf textarea{font:inherit;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--glass);color:var(--ink)}
+#cerr{color:var(--gold);text-align:center}
+button.btn{font:600 1rem Manrope,system-ui,sans-serif;padding:13px;border:0;border-radius:40px;background:var(--gold);color:var(--bg);cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#training">Training</a><a href="#contact">Contact</a></nav>
+<div class="mono" aria-hidden="true">MS</div>
+<h1>Muhammad Subhan</h1>
+<div class="role" id="role">AI tools and Canva design</div>
+<p>I work with AI tools and Canva, and I build simple, useful apps with Flow AI. I’m open to freelance work.</p>
+<div class="acts"><a class="btn main" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+</div></header>
+<main>
+<section class="w" id="projects"><h2>Projects</h2><ul>
+<li><b>School Management System</b>An app for organising school records and daily work.</li>
+<li><b>Admin Panel</b>One place to manage data and settings.</li>
+<li><b>Content Book</b>An app for keeping content organised.</li>
+<li><b>Calculator</b>A simple tool for everyday calculations.<details><summary>Open calculator</summary><output id="d" aria-live="polite">0</output><div id="k"></div></details></li>
+</ul></section>
+<section class="w" id="skills"><h2>Skills</h2><ul>
+<li><b>Artificial intelligence</b>Using AI tools to plan and build projects.</li>
+<li><b>Canva design</b>Social media posts and other visual content.</li>
+<li><b>Flow AI</b>Turning ideas into working apps.</li>
+</ul></section>
+<section class="w" id="tools"><h2>Tools and knowledge</h2><ul>
+<li><b>AI assistants</b><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Microsoft Copilot</span><span>Perplexity</span><span>Kimi</span></li>
+<li><b>AI concepts</b><span>Prompt engineering</span><span>large language models</span><span>token mechanics</span><span>RTCC framework</span><span>custom GPTs</span><span>Claude artifacts</span></li>
+<li><b>Design, video and voice</b><span>Canva</span><span>CapCut</span><span>D-ID</span><span>ElevenLabs</span><span>Pixabay</span><span>Google Flow</span><span>Google Stitch</span></li>
+<li><b>Development</b><span>VS Code</span><span>Antigravity</span><span>Git</span><span>GitHub</span><span>GitHub Desktop</span><span>SQLite</span></li>
+<li><b>Software engineering</b><span>Development life cycle</span><span>Classical waterfall</span><span>Iterative waterfall</span><span>V-shape</span><span>Prototyping</span><span>Incremental</span><span>Evolutionary</span><span>Spiral</span><span>Agile</span><span>Scrum</span></li>
+<li><b>Social platforms</b><span>Facebook</span><span>YouTube</span><span>Instagram</span><span>TikTok</span><span>LinkedIn</span><span>Fiverr</span></li>
+</ul></section>
+<section class="w" id="training"><h2>AI training</h2><ul>
+<li><b>Prompting</b>Custom GPTs, Claude artifacts, Perplexity deep research.</li>
+<li><b>SEO and content</b>Search intent, keyword clusters, Surfer SEO, AI editing.</li>
+<li><b>YouTube and faceless media</b>Video hooks, ElevenLabs, HeyGen, CapCut, Midjourney.</li>
+<li><b>Marketing and Meta ads</b>Audience research, ad copy, AdCreative.ai, Ads Manager.</li>
+<li><b>Open source AI</b>Ollama, LM Studio, Hugging Face, ComfyUI, FLUX.1.</li>
+<li><b>Freelancing</b>Fiverr and Upwork setup, client calls, proposals.</li>
+</ul></section>
+<section class="w" id="contact"><h2>Contact me</h2>
+<div id="cf">
+<input id="cn" placeholder="Your name" aria-label="Your name" autocomplete="name">
+<input id="ce" type="email" placeholder="Your Gmail" aria-label="Your Gmail" autocomplete="email">
+<input id="cp" type="tel" placeholder="Your phone number" aria-label="Your phone number" autocomplete="tel">
+<textarea id="cm" rows="4" placeholder="Your message" aria-label="Your message"></textarea>
+<button type="button" class="btn main" id="send">Send</button>
+<div id="cerr" role="alert"></div>
+</div><ul>
+<li><a href="https://www.linkedin.com/in/muhammed-subhan-891046423/" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://www.fiverr.com/subhanhafeez038" target="_blank" rel="noopener">Fiverr</a></li>
+<li><a href="https://github.com/subhanhafeez038-max" target="_blank" rel="noopener">GitHub</a></li>
+</ul></section>
+</main>
+<footer class="w">© 2026 Muhammad Subhan</footer>
+<script>
+(()=>{const d=document.getElementById('d'),k=document.getElementById('k');let e='';
+const calc=s=>{const t=s.match(/(^-)?[\d.]+(e[+-]?\d+)?|[-+×÷]/g)||[],a=[Number(t[0])];for(let i=1;i<t.length;i+=2){const o=t[i],n=Number(t[i+1]);if(o=='×')a.push(a.pop()*n);else if(o=='÷')a.push(a.pop()/n);else a.push(o=='-'?-n:n)}return a.reduce((x,y)=>x+y,0)};
+for(const c of ['C','⌫','÷','×','7','8','9','-','4','5','6','+','1','2','3','=','0','.']){const b=document.createElement('button');b.type='button';b.textContent=c;b.onclick=()=>{if(c=='C')e='';else if(c=='⌫')e=e.slice(0,-1);else if(c=='='){if(/[\d.]$/.test(e)){const r=calc(e);e=Number.isFinite(r)?String(+r.toPrecision(12)):'';if(!e){d.textContent='Error';return}}}else if('+-×÷'.includes(c)){if(e)e=e.replace(/[-+×÷]$/,'')+c}else if(c!='.'||!/\.\d*$/.test(e))e+=c;d.textContent=e||'0'};k.append(b)}})();
+</script>
+<script>
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const el=document.getElementById('role'),t=['AI tools and Canva design','Apps built with Flow AI','Open to freelance work'];let i=0,n=t[0].length,d=-1;
+const type=()=>{n+=d;el.textContent=t[i].slice(0,n)||'\u00a0';let w=d<0?30:60;if(n==0){d=1;i=(i+1)%t.length}else if(n==t[i].length){d=-1;w=2200}setTimeout(type,w)};setTimeout(type,2200);
+if('IntersectionObserver'in window){const o=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('r');o.unobserve(x.target)}}),{rootMargin:'0px 0px -40px'});document.querySelectorAll('section').forEach(x=>{x.classList.add('r');o.observe(x)})}
+document.querySelectorAll('#projects li').forEach(c=>c.onpointermove=e=>{const b=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-b.left+'px');c.style.setProperty('--y',e.clientY-b.top+'px')})})();
+</script>
+<script>
+(()=>{const g=i=>document.getElementById(i),err=g('cerr'),b=g('send');
+b.onclick=async()=>{const v=i=>g(i).value.trim();if(!v('cn')||!v('cp')||!v('ce')){err.textContent='Please enter your name, phone number and Gmail.';return}
+if(location.protocol==='file:'){err.textContent='This form only works after the page is uploaded online.';return}
+b.disabled=true;err.textContent='Sending…';
+try{const r=await fetch('https://formsubmit.co/ajax/hafeezsubhan774@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:v('cn'),email:v('ce'),phone:v('cp'),message:v('cm'),_subject:'New portfolio message'})});
+const d=await r.json();if(!r.ok||String(d.success)!='true')throw new Error(d.message||r.status);err.textContent='Thank you. Your message has been sent.';['cn','ce','cp','cm'].forEach(i=>g(i).value='')}
+catch(e){err.textContent='Message could not be sent ('+e.message+'). Please email hafeezsubhan774@gmail.com.'}b.disabled=false}})();
+</script>
+</body>
+</html>
